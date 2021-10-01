@@ -1,1 +1,1 @@
-This wiki is brought to you R&A
+This wiki is made available by your R&A team
