@@ -1,11 +1,12 @@
 Welcome to the Roadmap-Architecture-Community wiki!
 
 # About this site
+This site helps you with providing information regarding architecture processes and howto information.
 
 # About us
-
-![architecture team](https://www.google.com/search?q=architecture+team&rlz=1C1CHFX_enNL758NL758&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiQgP_xuKnzAhWQGewKHWmAA60Q_AUoAXoECAEQAw&biw=2560&bih=1329&dpr=1.5#imgrc=JP5V1USJkDqkmM)
+We are the best team.
+![architecture team](https://previews.123rf.com/images/dolgachov/dolgachov1504/dolgachov150402731/38879478-business-people-architecture-and-team-work-concept-close-up-of-architects-team-hands-and-blueprint-o.jpg)
 
 # What we do
-
+Nothing
 
